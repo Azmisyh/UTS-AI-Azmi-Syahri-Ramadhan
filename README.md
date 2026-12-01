@@ -1,12 +1,10 @@
 # UTS Intelegensi Buatan: Klasifikasi Spesies Penguin (Kasus 3)
- 
-| | |
-|---|---|
-| **Nama** | Azmi Syahri Ramadhan |
-| **NIM** | 23552011068 |
-| **Kelas** | TIF RP 23B |
-| **Mata kuliah** | Intelegensi Buatan |
-| **Dosen pengampu** | Muhammad Ikhwan Fathulloh, S.Kom. |
+
+### Nama: Azmi Syahri Ramadhan
+### NIM: 23552011068
+### Kelas: TIF RP 23B
+### Mata kuliah: Intelegensi Buatan
+### Dosen pengampu: Muhammad Ikhwan Fathulloh, S.Kom.
  
 ## Penentuan Kasus
  
