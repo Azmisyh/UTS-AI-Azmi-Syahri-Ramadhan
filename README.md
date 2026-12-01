@@ -72,14 +72,3 @@ Seluruh data uji terklasifikasi benar. Karena data uji hanya 69 sampel, hasil in
 | `Laporan_UTS_Intelegensi_Buatan_23552011068.pdf` | Laporan |
 | `hasil_uts_penguins.zip` | Arsip hasil pengerjaan |
 | `requirements.txt` | Daftar library |
- 
-## Cara Menjalankan
- 
-```bash
-pip install -r requirements.txt
-python latih.py            # melatih model dan membuat ulang folder models/
-streamlit run app.py       # membuka aplikasi di browser
-```
- 
-Untuk Google Colab, buka `notebook/kasus03_penguins_colab.ipynb` lalu jalankan semua sel dari atas; sel terakhir menjalankan aplikasi Streamlit lewat tautan publik sementara.
- 
