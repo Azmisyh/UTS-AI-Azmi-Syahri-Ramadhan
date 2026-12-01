@@ -1,6 +1,9 @@
 # UTS Intelegensi Buatan — Kasus 3: Klasifikasi Spesies Penguin
 
-Universitas Teknologi Bandung · Teknik Informatika · TIF RP 23B
+NAMA: AZMI SYAHRI RAMADHAN
+NPM: 23552011068
+KELAS: TIF RP 23B
+
 Dosen pengampu: Muhammad Ikhwan Fathulloh, S.Kom.
 NIM 23552011068 → jumlah digit 33 → 33 mod 10 = 3 → **Kasus 3** (`kasus03_penguins.csv`, target `species`).
 
