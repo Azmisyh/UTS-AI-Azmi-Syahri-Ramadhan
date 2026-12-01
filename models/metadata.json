@@ -1,0 +1,179 @@
+{
+  "model_terpilih": "Random Forest",
+  "varian_terpilih": "tambah",
+  "kelas": [
+    "Adelie",
+    "Chinstrap",
+    "Gentoo"
+  ],
+  "fitur_input": [
+    "island",
+    "sex",
+    "bill_length_mm",
+    "bill_depth_mm",
+    "flipper_length_mm",
+    "body_mass_g"
+  ],
+  "fitur_dipakai": [
+    "bill_length_mm",
+    "bill_depth_mm",
+    "flipper_length_mm",
+    "body_mass_g",
+    "bill_ratio",
+    "island",
+    "sex"
+  ],
+  "kolom_dibuang": {
+    "year": "Tahun pengamatan bukan ciri biologis penguin; hanya penanda waktu pencatatan sehingga berisiko membuat model menghafal pola pengambilan data.",
+    "species": "Ini target yang diprediksi."
+  },
+  "pulau": [
+    "Biscoe",
+    "Dream",
+    "Torgersen"
+  ],
+  "nilai_sex": [
+    "female",
+    "male",
+    "unknown"
+  ],
+  "rentang": {
+    "bill_length_mm": [
+      33.1,
+      44.9,
+      59.6
+    ],
+    "bill_depth_mm": [
+      13.1,
+      17.3,
+      21.5
+    ],
+    "flipper_length_mm": [
+      172.0,
+      197.0,
+      231.0
+    ],
+    "body_mass_g": [
+      2700.0,
+      4050.0,
+      6300.0
+    ]
+  },
+  "tabel_cv": {
+    "Logistic Regression": {
+      "asli": {
+        "f1_macro_mean": 0.9879626915597323,
+        "f1_macro_std": 0.013863305880568014,
+        "accuracy_mean": 0.9901907968574636,
+        "accuracy_std": 0.01139876379163362
+      },
+      "tambah": {
+        "f1_macro_mean": 0.9924205353032903,
+        "f1_macro_std": 0.010731516268837607,
+        "accuracy_mean": 0.9938496071829405,
+        "accuracy_std": 0.008698316495420215
+      },
+      "tambah_buang": {
+        "f1_macro_mean": 0.9892531083508527,
+        "f1_macro_std": 0.014253080353863554,
+        "accuracy_mean": 0.9914478114478114,
+        "accuracy_std": 0.011299494747582095
+      }
+    },
+    "Random Forest": {
+      "asli": {
+        "f1_macro_mean": 0.9853286447454059,
+        "f1_macro_std": 0.015206690928411959,
+        "accuracy_mean": 0.9878114478114477,
+        "accuracy_std": 0.012745608796574793
+      },
+      "tambah": {
+        "f1_macro_mean": 0.9925868589804099,
+        "f1_macro_std": 0.01048830322137449,
+        "accuracy_mean": 0.9938720538720538,
+        "accuracy_std": 0.008666747767378401
+      },
+      "tambah_buang": {
+        "f1_macro_mean": 0.9777732104176107,
+        "f1_macro_std": 0.013728856095493501,
+        "accuracy_mean": 0.9816835016835018,
+        "accuracy_std": 0.011571785305787088
+      }
+    },
+    "KNN": {
+      "asli": {
+        "f1_macro_mean": 0.983723004767515,
+        "f1_macro_std": 0.015067159171568643,
+        "accuracy_mean": 0.9865095398428732,
+        "accuracy_std": 0.012555787855671007
+      },
+      "tambah": {
+        "f1_macro_mean": 0.986737267032471,
+        "f1_macro_std": 0.010853157705198145,
+        "accuracy_mean": 0.9889786756453423,
+        "accuracy_std": 0.00899980678396961
+      },
+      "tambah_buang": {
+        "f1_macro_mean": 0.9847565940060009,
+        "f1_macro_std": 0.015898996050750527,
+        "accuracy_mean": 0.9877665544332211,
+        "accuracy_std": 0.012831576746686849
+      }
+    }
+  },
+  "cv_terpilih": {
+    "f1_macro_mean": 0.9925868589804099,
+    "f1_macro_std": 0.01048830322137449,
+    "accuracy_mean": 0.9938720538720538,
+    "accuracy_std": 0.008666747767378401
+  },
+  "metrik_test": {
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "roc_auc_ovr_macro": 1.0,
+    "per_kelas": {
+      "Adelie": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 30.0
+      },
+      "Chinstrap": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 14.0
+      },
+      "Gentoo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 25.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        0,
+        14,
+        0
+      ],
+      [
+        0,
+        0,
+        25
+      ]
+    ],
+    "jumlah_test": 69
+  },
+  "jumlah_train": 273,
+  "seed": 42,
+  "cv": "RepeatedStratifiedKFold 5-fold x 3 ulangan",
+  "versi_sklearn": "1.9.1"
+}
